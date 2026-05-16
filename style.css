@@ -1,0 +1,29 @@
+img{
+    height: 250px;
+    border: 10px dashed purple ;
+}
+
+body{
+    background-color: black;
+}
+h2{
+    color: #FFC81E;
+    font-family: Libre Baskerville , sans-serif;
+    text-transform: uppercase;
+   
+}
+
+h3{
+    color : #4C8CE4 ;
+    font-family: Roboto Slab, sans-serif;    ;
+    
+    
+}
+
+div{
+    
+    width: 50%;
+    margin-top: 10%;
+    margin-left: 25%;
+    text-align: center;
+}
